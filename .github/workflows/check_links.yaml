@@ -1,10 +1,10 @@
-# Check links on the 20th day of the month.
-# 20th as the first letter of the project name (Thor Veen) is the 20th letter in the alphabet.
+# Check links on the 16th day of the month.
+# 16th as the first letter of the project name (ProjectThorVeen) is the 16th letter in the alphabet.
 on:
   push:
   pull_request:
   schedule:
-  - cron: "0 0 20 * *"
+  - cron: "0 0 16 * *"
   workflow_dispatch:
 
 name: check_links
