@@ -8,5 +8,4 @@ ProjectThorVeen is one of [Richèl Bilderbeek's tools](https://richelbilderbeek.
 
 ## Links
 
-- [Source code](https://github.com/richelbilderbeek/ProjectThorVeen)
 - [Richèl Bilderbeek's tools](https://richelbilderbeek.github.io/tools/)
